@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новиков Даниил — Веб-разработчик</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#hero" class="logo">D.Novikov<span>.dev</span></a>
+            <nav class="nav" id="nav">
+                <a href="#about">О себе</a>
+                <a href="#skills">Стек</a>
+                <a href="#portfolio">Портфолио</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Переключить тему" title="Сменить тему">🌙</button>
+                <button id="burger" class="burger" aria-label="Открыть меню" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Первый экран -->
+        <section id="hero" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="badge">Студент · Группа ИСИП 23-9-2</span>
+                    <h1>Привет, я <span class="gradient-text">Даниил Новиков</span></h1>
+                    <p class="lead">Начинающий веб-разработчик. Люблю превращать идеи в аккуратные интерфейсы и понятную серверную логику.</p>
+                    <p class="goal">🎯 <strong>Цель:</strong> стать уверенным fullstack-разработчиком и создавать полезные сервисы для людей.</p>
+                    <div class="hero-btns">
+                        <a href="#portfolio" class="btn btn-primary">Смотреть проекты</a>
+                        <a href="#contacts" class="btn btn-outline">Связаться</a>
+                    </div>
+                </div>
+                <div class="hero-avatar" aria-hidden="true">
+                    <div class="avatar-circle">
+                        <span>DN</span>
+                    </div>
+                    <div class="code-float">
+                        <code>&lt;?php echo "Hello, world!"; ?&gt;</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. О себе -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">О себе и учебный опыт</h2>
+                <div class="about-grid">
+                    <article class="card">
+                        <h3>Что давалось легче всего</h3>
+                        <p>Основы HTML/CSS, работа с массивами и циклами в PHP, а также построение запросов к базе данных через PDO. Понравилось делать интерфейсы, где всё логично и предсказуемо.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Что вызывает интерес</h3>
+                        <p>Больше всего цепляет связка <strong>Backend + БД</strong>: когда за формой стоит реальная логика, проверки прав, фильтрация и асинхронные запросы через fetch. Также интересна адаптивная вёрстка и микровзаимодействия.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Стек -->
+        <section id="skills" class="section alt-bg">
+            <div class="container">
+                <h2 class="section-title">Стек технологий</h2>
+                <div class="filters" id="skill-filters" role="group" aria-label="Фильтр навыков">
+                    <button class="filter-btn active" data-filter="all">Все</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend</button>
+                    <button class="filter-btn" data-filter="backend">Backend</button>
+                    <button class="filter-btn" data-filter="db">Базы данных</button>
+                    <button class="filter-btn" data-filter="tools">Инструменты</button>
+                </div>
+                <div class="skills-grid" id="skills-grid">
+                    <article class="skill-card" data-category="frontend">
+                        <h3>HTML5 / CSS3</h3>
+                        <p class="level">уверенно пишу код</p>
+                        <div class="bar"><span style="width: 80%"></span></div>
+                    </article>
+                    <article class="skill-card" data-category="frontend">
+                        <h3>JavaScript (ES6+)</h3>
+                        <p class="level">делал учебные лабы</p>
+                        <div class="bar"><span style="width: 65%"></span></div>
+                    </article>
+                    <article class="skill-card" data-category="backend">
+                        <h3>PHP (процедурный и ООП)</h3>
+                        <p class="level">делал учебные лабы</p>
+                        <div class="bar"><span style="width: 75%"></span></div>
+                    </article>
+                    <article class="skill-card" data-category="backend">
+                        <h3>REST / AJAX (fetch + JSON)</h3>
+                        <p class="level">знаю теорию и применял</p>
+                        <div class="bar"><span style="width: 65%"></span></div>
+                    </article>
+                    <article class="skill-card" data-category="db">
+                        <h3>MySQL / MariaDB</h3>
+                        <p class="level">уверенно пишу код</p>
+                        <div class="bar"><span style="width: 70%"></span></div>
+                    </article>
+                    <article class="skill-card" data-category="db">
+                        <h3>PDO и подготовленные запросы</h3>
+                        <p class="level">делал учебные лабы</p>
+                        <div class="bar"><span style="width: 70%"></span></div>
+                    </article>
+                    <article class="skill-card" data-category="tools">
+                        <h3>Git / GitHub</h3>
+                        <p class="level">знаю теорию</p>
+                        <div class="bar"><span style="width: 55%"></span></div>
+                    </article>
+                    <article class="skill-card" data-category="tools">
+                        <h3>Терминал macOS / Homebrew</h3>
+                        <p class="level">уверенно пишу код</p>
+                        <div class="bar"><span style="width: 75%"></span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Портфолио -->
+        <section id="portfolio" class="section">
+            <div class="container">
+                <h2 class="section-title">Мини-портфолио</h2>
+                <div class="portfolio-grid">
+                    <article class="project-card">
+                        <div class="project-preview preview-1">
+                            <span>Добрые встречи</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Реестр мероприятий для пенсионеров</h3>
+                            <p>Веб-приложение с регистрацией, ролями, заявками, отзывами и асинхронной сменой статусов.</p>
+                            <p class="tech">PHP · MySQL · PDO · JS fetch</p>
+                            <button class="btn btn-small open-modal" data-project="p1">Подробнее</button>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-preview preview-2">
+                            <span>Грузоперевозки</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Сводная ведомость грузоперевозок</h3>
+                            <p>Загрузка TXT-файла, проверка строк, расчёт стоимости, отчёт с перезаписью и дозаписью файлов.</p>
+                            <p class="tech">PHP · файловые функции · ООП-версия</p>
+                            <button class="btn btn-small open-modal" data-project="p2">Подробнее</button>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-preview preview-3">
+                            <span>Таблица Пифагора</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Таблица Пифагора и заказы кафе</h3>
+                            <p>Вложенные циклы, switch, динамическая раскраска ячеек, проверка ввода и подсчёт итогов.</p>
+                            <p class="tech">PHP · циклы · условные операторы</p>
+                            <button class="btn btn-small open-modal" data-project="p3">Подробнее</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Контакты -->
+        <section id="contacts" class="section alt-bg">
+            <div class="container">
+                <h2 class="section-title">Контакты и планы</h2>
+                <div class="contacts-grid">
+                    <div class="card">
+                        <h3>Связаться со мной</h3>
+                        <p>📱 MAX / Телефон: <strong>+7 (982) 934-29-29</strong></p>
+                        <p>🐙 GitHub: <a href="https://github.com/plskyyy" target="_blank" rel="noopener">github.com/plskyyy</a></p>
+                        <div class="learning-box">
+                            <h4>Чему хочу научиться за время практики</h4>
+                            <ul>
+                                <li>Уверенно работать с Git и оформлять проекты в репозиториях.</li>
+                                <li>Писать более чистый и переиспользуемый JavaScript.</li>
+                                <li>Проектировать удобные интерфейсы с учётом мобильных устройств.</li>
+                                <li>Углубить работу с БД и безопасностью (валидация, подготовленные запросы).</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>Обратная связь</h3>
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name">Имя *</label>
+                                <input type="text" id="name" name="name" placeholder="Как к вам обращаться">
+                                <span class="error-msg" id="err-name"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" placeholder="example@mail.ru">
+                                <span class="error-msg" id="err-email"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Сообщение *</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Ваш вопрос или предложение"></textarea>
+                                <span class="error-msg" id="err-message"></span>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Отправить</button>
+                            <p class="form-success" id="form-success" hidden>✅ Спасибо! Сообщение проверено и готово к отправке (демо-режим).</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Новиков Даниил · Учебная практика УП.09.01 · Группа ИСИП 23-9-2</p>
+        </div>
+    </footer>
+
+    <!-- Модальное окно проекта -->
+    <div class="modal" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close" aria-label="Закрыть">×</button>
+            <h3 id="modal-title"></h3>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
